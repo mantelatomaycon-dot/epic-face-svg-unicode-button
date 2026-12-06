@@ -3,25 +3,25 @@
 <table bgcolor="#0f172a" border="4" cellpadding="25" cellspacing="10" width="100%">
   <tr>
     <td bgcolor="#ffeb3b" align="center" colspan="3">
-      <h1>$\color{#0f172a}{\text{(◔ ᗜ ◔) INTERACTIVE LAB PAGE}}$</h1>
+      <h1><font color="#0f172a">(◔ ᗜ ◔) INTERACTIVE LAB PAGE</font></h1>
     </td>
   </tr>
   <tr>
     <td bgcolor="#1e293b" align="center" colspan="3">
-      <h1>$\color{#ffeb3b}{\text{(◔ ᗜ ◔)}}$</h1>
-      <p>$\color{#00e5ff}{\text{Welcome to the colorful interactive Markdown laboratory}}$</p>
-      <a href="https://github.com">$\color{#ff007f}{\text{〔Click Here〕}}$</a>
+      <h1><font color="#ffeb3b">(◔ ᗜ ◔)</font></h1>
+      <p><font color="#00e5ff">Welcome to the colorful interactive Markdown laboratory</font></p>
+      <a href="https://github.com"><font color="#ff007f" size="5"><b>〔C̲̅l̲̅i̲̅c̲̅k̲̅ ̲̅H̲̅e̲̅r̲̅e̲̅〕</b></font></a>
     </td>
   </tr>
   <tr>
     <td bgcolor="#ff007f" align="center">
-      <b>$\color{#ffffff}{\text{(◔ ᗜ ◔)}}$</b>
+      <b><font color="#ffffff" size="5">(◔ ᗜ ◔)</font></b>
     </td>
     <td bgcolor="#00e5ff" align="center">
-      <a href="https://github.com">$\color{#0f172a}{\text{〔Click Here〕}}$</a>
+      <a href="https://github.com"><font color="#0f172a" size="4"><b>〔C̲̅l̲̅i̲̅c̲̅k̲̅ ̲̅H̲̅e̲̅r̲̅e̲̅〕</b></font></a>
     </td>
     <td bgcolor="#00ff88" align="center">
-      <b>$\color{#0f172a}{\text{BGCOLOR IN MD}}$</b>
+      <b><font color="#0f172a" size="4">HTML COLOR IN MD</font></b>
     </td>
   </tr>
 </table>
@@ -32,10 +32,10 @@
   <tr>
     <td bgcolor="#a855f7" align="center">
       <details>
-        <summary>$\color{#ffffff}{\text{〔Open Secret Lab Box〕}}$</summary>
+        <summary><font color="#ffffff" size="4"><b>〔O̲̅p̲̅e̲̅n̲̅ ̲̅S̲̅e̲̅c̲̅r̲̅e̲̅t̲̅ ̲̅L̲̅a̲̅b̲̅ ̲̅B̲̅o̲̅x̲̅〕</b></font></summary>
         <br>
-        <h1>$\color{#ffeb3b}{\text{(◔ ᗜ ◔)}}$</h1>
-        <a href="https://example.com">$\color{#00ff88}{\text{〔Click Here〕}}$</a>
+        <h1><font color="#ffeb3b">(◔ ᗜ ◔)</font></h1>
+        <a href="https://example.com"><font color="#00ff88" size="5"><b>〔C̲̅l̲̅i̲̅c̲̅k̲̅ ̲̅H̲̅e̲̅r̲̅e̲̅〕</b></font></a>
       </details>
     </td>
   </tr>
