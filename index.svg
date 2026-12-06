@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <rect width="800" height="600" fill="#0f172a" />
+
+  <text x="400" y="90" font-family="sans-serif" font-size="38" font-weight="bold" fill="#ffeb3b" text-anchor="middle">
+    (◔ ᗜ ◔) INTERACTIVE SVG LAB
+    <animate attributeName="fill" values="#ffeb3b;#00e5ff;#ff007f;#00ff88;#ffeb3b" dur="4s" repeatCount="indefinite" />
+  </text>
+
+  <g cursor="pointer">
+    <circle id="faceBg" cx="400" cy="260" r="85" fill="#ffeb3b" stroke="#ffffff" stroke-width="6">
+      <animate attributeName="r" begin="click" values="85;115;75;85" dur="0.45s" />
+      <animate attributeName="fill" begin="click" values="#ffeb3b;#ff007f;#00e5ff;#00ff88;#ffeb3b" dur="0.8s" />
+    </circle>
+    <text x="400" y="275" font-family="sans-serif" font-size="42" font-weight="bold" fill="#0f172a" text-anchor="middle" pointer-events="none">
+      (◔ ᗜ ◔)
+    </text>
+  </g>
+
+  <text x="400" y="385" font-family="sans-serif" font-size="18" fill="#94a3b8" text-anchor="middle">
+    Click the face above to trigger SMIL pulse or click the button below
+  </text>
+
+  <a href="https://github.com" target="_blank">
+    <g cursor="pointer">
+      <rect x="240" y="430" width="320" height="75" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="4">
+        <set attributeName="fill" to="#38bdf8" begin="mouseover" end="mouseout" />
+        <set attributeName="stroke" to="#ffeb3b" begin="mouseover" end="mouseout" />
+      </rect>
+      <text id="btnText" x="400" y="477" font-family="sans-serif" font-size="28" font-weight="bold" fill="#38bdf8" text-anchor="middle" pointer-events="none">
+        〔C̲̅l̲̅i̲̅c̲̅k̲̅ ̲̅H̲̅e̲̅r̲̅e̲̅〕
+        <set attributeName="fill" to="#0f172a" begin="mouseover" end="mouseout" />
+      </text>
+    </g>
+  </a>
+
+  <text x="0" y="0" opacity="0">Invisibility</text>
+</svg>
